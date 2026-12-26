@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = 'https://aurum-goldea.com';
+  const baseUrl = 'https://buy.aurum-goldea.com';
   
   return [
     {
